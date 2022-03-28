@@ -34,4 +34,4 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
    b. Create a new branch by selecting the green ‘Propose changes’ button. GitHub will initiate your pull request.
 
-
+![screenshot of proposing changes](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/propose-changes.png)
