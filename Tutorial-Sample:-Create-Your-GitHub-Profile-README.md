@@ -38,6 +38,8 @@ For example, suppose you want to showcase your coding skills to find a new job. 
 
 10. Replace the template text with your profile README content.
 
+![screenshot of editing a new README](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/edit-new-readme.png)
+
 Use GitHub’s [basic writing and formatting syntax guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn about the Markdown content you can include in your README file.
 
 Three conditions must be met for GitHub to display the README on your profile. If your README doesn’t appear on your profile, you can troubleshoot by checking if the following criteria are met: 
