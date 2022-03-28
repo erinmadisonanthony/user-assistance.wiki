@@ -18,6 +18,8 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
 5. Optional: Add a description of the file in the ‘Commit changes’ box below the file uploader. A description helps others understand the purpose of the content you are adding to the repository.
 
+![screenshot of upload options](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/upload-options.png)
+
 6. At the bottom of the ‘Commit changes’ box, select a radio button for one of two options:
 
    a. Commit directly to the current repository branch.
