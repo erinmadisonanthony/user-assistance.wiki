@@ -14,25 +14,27 @@ For example, suppose you want to showcase your coding skills to find a new job. 
 
 1. [Create](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account) or [log in](https://github.com/login) to your GitHub account. 
 
-1. At the far right of the top navigation bar, select the ‘+’ icon.
+2. At the far right of the top navigation bar, select the ‘+’ icon.
 
-1. Select ‘New repository’ from the drop-down menu.
+3. Select ‘New repository’ from the drop-down menu.
 
 ![screenshot of creating a new repository](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/create-new-repo.png)
 
-1. In the ‘Repository name’ form field, enter your GitHub username. You’ll receive a pop-up notification that you’re creating a special repository to add a README to your profile.
+4. In the ‘Repository name’ form field, enter your GitHub username. You’ll receive a pop-up notification that you’re creating a special repository to add a README to your profile.
 
-1. Optional: Add a description of the repository.
+5. Optional: Add a description of the repository.
 
-1. Select the ‘Public’ radio button to create a public repository. 
+![screenshot of naming a new repository](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/name-new-repo.png)
 
-1. Select the ‘Add a README file’ checkbox to initialize the README file.
+6. Select the ‘Public’ radio button to create a public repository. 
 
-1. At the bottom of the screen, select the green ‘Create repository’ button to create your repository.
+7. Select the ‘Add a README file’ checkbox to initialize the README file.
 
-1. At the top of the right sidebar, select the green ‘Edit README’ button to edit your file. The file editor will open with some template text.
+8. At the bottom of the screen, select the green ‘Create repository’ button to create your repository.
 
-1. Replace the template text with your profile README content.
+9. At the top of the right sidebar, select the green ‘Edit README’ button to edit your file. The file editor will open with some template text.
+
+10. Replace the template text with your profile README content.
 
 Use GitHub’s [basic writing and formatting syntax guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn about the Markdown content you can include in your README file.
 
