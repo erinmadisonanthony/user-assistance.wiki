@@ -30,4 +30,8 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
    a. Commit to the current branch by selecting the green ‘Commit changes’ button. GitHub will add your files to the repository.
 
+![screenshot of committing changes](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/commit-changes.png)
+
    b. Create a new branch by selecting the green ‘Propose changes’ button. GitHub will initiate your pull request.
+
+
