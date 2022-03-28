@@ -8,6 +8,8 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
 3. A dropdown menu will appear. Select the ‘Upload files’ option.
 
+![screenshot of uploading a file](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/upload-files.png)
+
 4. A file upload page will appear with two options:
 
    a. Drag and drop your file(s) onto the interface.
