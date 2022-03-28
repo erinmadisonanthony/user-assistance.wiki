@@ -32,6 +32,8 @@ For example, suppose you want to showcase your coding skills to find a new job. 
 
 8. At the bottom of the screen, select the green ‘Create repository’ button to create your repository.
 
+![screenshot of new repository options](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/new-repo-buttons.png)
+
 9. At the top of the right sidebar, select the green ‘Edit README’ button to edit your file. The file editor will open with some template text.
 
 10. Replace the template text with your profile README content.
