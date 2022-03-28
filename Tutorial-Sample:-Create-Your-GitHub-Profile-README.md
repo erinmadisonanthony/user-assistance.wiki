@@ -18,8 +18,6 @@ For example, suppose you want to showcase your coding skills to find a new job. 
 
 1. Select ‘New repository’ from the drop-down menu.
 
-![screenshot of creating a new repository](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/create-new-repository.png)
-
 1. In the ‘Repository name’ form field, enter your GitHub username. You’ll receive a pop-up notification that you’re creating a special repository to add a README to your profile.
 
 1. Optional: Add a description of the repository.
