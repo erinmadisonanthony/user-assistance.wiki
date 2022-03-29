@@ -158,6 +158,8 @@ Select the ‘+’ icon on the right side of the top navigation bar to view the 
 
 **New project.** Select this option to create a new GitHub [project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects).
 
+![screenshot of actions dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/actions-dropdown-menu.png)
+
 ### Account Dropdown Menu
 
 Select your account profile picture on the right side of the top navigation bar to view the account dropdown menu options. You'll see the following menu options:
