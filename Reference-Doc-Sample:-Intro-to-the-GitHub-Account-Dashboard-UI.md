@@ -108,6 +108,8 @@ GitHub also allows you to sort search results by the following criteria:
 * Least recently updated
 * Most reactions (by reaction type)
 
+![screenshot of issues UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/issues-ui.png)
+
 ### Marketplace
 
 Select the ‘Marketplace’ link to view the GitHub [marketplace](https://github.com/marketplace). The marketplace allows you to search for tools to extend GitHub’s functionality.
