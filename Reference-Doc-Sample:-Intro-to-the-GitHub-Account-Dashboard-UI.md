@@ -206,6 +206,8 @@ Select the dropdown menu next to your [organization](https://docs.github.com/en/
 
 * **Create organization.** Select this option to create a new GitHub organization.
 
+![screenshot of organization dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/organization-dropdown-menu.png)
+
 ### Recent Repositories
 
 Select the green ‘New’ button to create a new GitHub [repository](https://docs.github.com/en/repositories). You can input text into the ‘Find a repository…’ search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
