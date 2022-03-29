@@ -61,6 +61,8 @@ GitHub also allows you to sort search results by the following criteria:
 * Recently updated
 * Least recently updated
 
+![screenshot of search box UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/search-box-ui.png)
+
 ### Pull Requests
 
 Select the ‘Pull requests’ link to view your [pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). GitHub organizes search results into the following categories:
