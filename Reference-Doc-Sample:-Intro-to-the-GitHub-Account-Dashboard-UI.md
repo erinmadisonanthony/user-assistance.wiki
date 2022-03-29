@@ -114,6 +114,8 @@ GitHub also allows you to sort search results by the following criteria:
 
 Select the ‘Marketplace’ link to view the GitHub [marketplace](https://github.com/marketplace). The marketplace allows you to search for tools to extend GitHub’s functionality.
 
+![screenshot of marketplace UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/marketplace-ui.png)
+
 ### Explore
 
 Select the ‘Explore’ link to see the latest trending items of interest in the GitHub community. You can “[star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)” topics and repositories of interest to train GitHub’s algorithm to show you the most relevant content. 
