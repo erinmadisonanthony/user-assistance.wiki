@@ -190,6 +190,8 @@ Select your account profile picture on the right side of the top navigation bar 
 
 **Sign out.** Select this option to [log out](https://github.com/logout) of your GitHub account.
 
+![screenshot of account dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/account-dropdown-menu.png)
+
 ## Sidebar Tools
 
 The sidebar contains an organization dropdown menu, a list of links to recent repositories, and a list of links to recent activity.
