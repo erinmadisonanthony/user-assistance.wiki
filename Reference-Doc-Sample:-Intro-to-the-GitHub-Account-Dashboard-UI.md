@@ -142,6 +142,8 @@ You can select from the following categories in the filter search bar on the not
 * Notification author
 * Organization
 
+![screenshot of notifications UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/notifications-ui.png)
+
 ### Actions Dropdown Menu
 
 Select the ‘+’ icon on the right side of the top navigation bar to view the actions dropdown menu options. You'll see the following menu options:
