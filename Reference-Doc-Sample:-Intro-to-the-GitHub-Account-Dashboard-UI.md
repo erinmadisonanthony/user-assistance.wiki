@@ -223,3 +223,5 @@ The recent activity section displays a list of links to recent actions you’ve 
 ## News Feed
 
 The news feed displays a list of notifications about GitHub users you’ve [followed](https://docs.github.com/en/get-started/exploring-projects-on-github/following-people) and [topics](https://github.com/topics) or [repositories](https://docs.github.com/en/repositories) you’ve [watched](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) or [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
+
+![screenshot of news feed UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/news-feed-ui.png)
