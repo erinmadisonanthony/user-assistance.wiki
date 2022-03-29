@@ -120,6 +120,8 @@ Select the ‘Marketplace’ link to view the GitHub [marketplace](https://githu
 
 Select the ‘Explore’ link to see the latest trending items of interest in the GitHub community. You can “[star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)” topics and repositories of interest to train GitHub’s algorithm to show you the most relevant content. 
 
+![screenshot of explore UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/explore-ui.png)
+
 ### Notifications
 
 Select the bell-shaped icon on the right side of the top navigation bar to view notifications of recent activity on GitHub. 
