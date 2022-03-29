@@ -28,7 +28,9 @@ The GitHub account dashboard has three primary user interface (UI) components:
 
 1. Top navigation bar 
 2. Sidebar 
-3. Newsfeed
+3. News feed
+
+![screenshot of account dashboard UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/dashboard-ui.png)
 
 ## Top Navigation Bar Tools
 
