@@ -218,6 +218,8 @@ Select the green ‘New’ button to create a new GitHub [repository](https://do
 
 The recent activity section displays a list of links to recent actions you’ve taken on GitHub in reverse chronological order. 
 
+![screenshot of recent activity UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/recent-activity-ui.png)
+
 ## News Feed
 
 The news feed displays a list of notifications about GitHub users you’ve [followed](https://docs.github.com/en/get-started/exploring-projects-on-github/following-people) and [topics](https://github.com/topics) or [repositories](https://docs.github.com/en/repositories) you’ve [watched](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) or [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
