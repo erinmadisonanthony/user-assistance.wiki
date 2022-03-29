@@ -85,6 +85,8 @@ GitHub also allows you to sort search results by the following criteria:
 * Least recently updated
 * Most reactions (by reaction type)
 
+![screenshot of pull requests UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/pull-requests-ui.png)
+
 ### Issues 
 
 Select the ‘Issues’ link to view your [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues). GitHub organizes search results into the following categories:
