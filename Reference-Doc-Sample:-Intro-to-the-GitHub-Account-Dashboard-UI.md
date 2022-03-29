@@ -212,6 +212,8 @@ Select the dropdown menu next to your [organization](https://docs.github.com/en/
 
 Select the green ‘New’ button to create a new GitHub [repository](https://docs.github.com/en/repositories). You can input text into the ‘Find a repository…’ search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
 
+![screenshot of recent repositories UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/recent-repositories-ui.png)
+
 ### Recent Activity
 
 The recent activity section displays a list of links to recent actions you’ve taken on GitHub in reverse chronological order. 
