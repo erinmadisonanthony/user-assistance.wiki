@@ -1,1 +1,1 @@
-Erin Anthony's portfolio
+Erin Anthony's portfolio - see right sidebar for sample work
