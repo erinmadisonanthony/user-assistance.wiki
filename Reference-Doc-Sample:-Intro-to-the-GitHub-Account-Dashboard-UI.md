@@ -1,6 +1,28 @@
 # Intro to the GitHub Account Dashboard User Interface
 
-This guide will walk you through the tools available to you through the GitHub account dashboard and how to use them. To access your GitHub account dashboard, you must first [log in](https://github.com/) to your GitHub account.
+This guide will walk you through the tools available to you through the GitHub account dashboard and how to use them. 
+
+## Table of Contents
+
+1. [**Introduction**](#Introduction)
+2. [**Top Navigation Bar Tools**](#Top-Navigation-Bar-Tools)<br/>
+   i. [Search Box](#Search-Box)<br/>
+   ii. [Pull Requests](#Pull-Requests)<br/>
+   iii. [Issues](#Issues)<br/>
+   iv. [Marketplace](#Marketplace)<br/>
+   v. [Explore](#explore)<br/>
+   vi. [Notifications](#notifications)<br/>
+   vii. [Actions Dropdown Menu](#Actions-Dropdown-Menu)<br/>
+   viii. [Account Dropdown Menu](#Account-Dropdown-Menu)
+3. [**Sidebar Tools**](#Sidebar-Tools)<br/>
+   i. [Organization Dropdown Menu](#Organization-Dropdown-Menu)<br/>
+   ii. [Recent Repositories](#Recent-Repositories)<br/>
+   iii. [Recent Activity](#Recent-Activity)
+4. [**News Feed**](#News-Feed)
+
+## Introduction
+
+To access your GitHub account dashboard, you must first [log in](https://github.com/) to your GitHub account.
 
 The GitHub account dashboard has three primary user interface (UI) components: 
 
