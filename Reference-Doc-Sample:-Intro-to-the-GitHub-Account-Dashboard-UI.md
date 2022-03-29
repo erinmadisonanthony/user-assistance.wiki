@@ -112,56 +112,68 @@ You can select from the following categories in the filter search bar on the not
 
 Select the ‘+’ icon on the right side of the top navigation bar to view the actions dropdown menu options. You'll see the following menu options:
 
-New repository. Select this option to create a new GitHub repository.
+**New repository.** Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories).
 
-Import repository. Select this option to import an existing repository to GitHub.
+**Import repository.** Select this option to import an existing [repository](https://docs.github.com/en/repositories) to GitHub.
 
-New gist. Select this option to create a new GitHub gist.
+**New gist.** Select this option to create a new GitHub [gist](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists).
 
-New organization. Select this option to create a new GitHub organization.
+**New organization.** Select this option to create a new GitHub [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations).
 
-New project. Select this option to create a new GitHub project.
-Account Dropdown Menu
+**New project.** Select this option to create a new GitHub [project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects).
+
+### Account Dropdown Menu
+
 Select your account profile picture on the right side of the top navigation bar to view the account dropdown menu options. You'll see the following menu options:
 
-Set status. Select this option to set an availability status for others to view.
+**Set status.** Select this option to set an availability [status](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#setting-a-status) for others to view.
 
-Your profile. Select this option to view your GitHub account profile.
+**Your profile.** Select this option to view your GitHub account [profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile).
 
-Your repositories. Select this option to view your GitHub repositories.
+**Your repositories.** Select this option to view your GitHub [repositories](https://docs.github.com/en/repositories).
 
-Your codespaces. Select this option to view your GitHub codespaces.
+**Your codespaces.** Select this option to view your GitHub [codespaces](https://github.com/features/codespaces).
 
-Your organizations. Select this option to view your GitHub organizations.
+**Your organizations.** Select this option to view your GitHub [organizations](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations).
 
-Your projects. Select this option to view your GitHub projects.
+**Your projects.** Select this option to view your GitHub [projects](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects).
 
-Your stars. Select this option to view a list of repositories you’ve starred.
+**Your stars.** Select this option to view a list of repositories you’ve [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
 
-Your gists. Select this option to view your GitHub gists.
+**Your gists.** Select this option to view your GitHub [gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists).
 
-Upgrade. Select this option to upgrade your GitHub account plan.
+**Upgrade.** Select this option to [upgrade](https://docs.github.com/en/billing/managing-billing-for-your-github-account/upgrading-your-github-subscription) your GitHub account plan.
 
-Feature preview. Select this option to view a summary of new GitHub features.
+**Feature preview.** Select this option to view a summary of new GitHub [features](https://github.com/features).
 
-Help. Select this option to view GitHub’s product documentation and help links.
+**Help.** Select this option to view GitHub’s product [documentation](https://docs.github.com/en) and help links.
 
-Settings. Select this option to manage your GitHub account settings.
+**Settings.** Select this option to manage your GitHub account [settings](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-user-account-settings).
 
-Sign out. Select this option to log out of your GitHub account.
-Sidebar Tools
+**Sign out.** Select this option to [log out](https://github.com/logout) of your GitHub account.
+
+## Sidebar Tools
+
 The sidebar contains an organization dropdown menu, a list of links to recent repositories, and a list of links to recent activity.
-Organization Dropdown Menu
-Select the dropdown menu next to your organization name at the top of the sidebar to view the organization dropdown menu options. You'll see the following menu options:
 
-Switch dashboard context. Select this option to switch your dashboard context to another GitHub organization.
+### Organization Dropdown Menu
 
-Manage organizations. Select this option to manage your GitHub organizations.
+Select the dropdown menu next to your [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations) name at the top of the sidebar to view the organization dropdown menu options. You'll see the following menu options:
 
-Create organization. Select this option to create a new GitHub organization.
-Recent Repositories
-Select the green ‘New’ button to create a new GitHub repository. You can input text into the ‘Find a repository…’ search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
-Recent Activity
+* **Switch dashboard context.** Select this option to switch your dashboard context to another GitHub organization.
+
+* **Manage organizations.** Select this option to manage your GitHub organizations.
+
+* **Create organization.** Select this option to create a new GitHub organization.
+
+### Recent Repositories
+
+Select the green ‘New’ button to create a new GitHub [repository](https://docs.github.com/en/repositories). You can input text into the ‘Find a repository…’ search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
+
+### Recent Activity
+
 The recent activity section displays a list of links to recent actions you’ve taken on GitHub in reverse chronological order. 
-News Feed
-The news feed displays a list of notifications about GitHub users you’ve followed and topics or repositories you’ve watched or starred.
+
+## News Feed
+
+The news feed displays a list of notifications about GitHub users you’ve [followed](https://docs.github.com/en/get-started/exploring-projects-on-github/following-people) and [topics](https://github.com/topics) or [repositories](https://docs.github.com/en/repositories) you’ve [watched](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) or [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
