@@ -4,9 +4,9 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
 1. Open your web browser. Navigate to the GitHub repository page where you would like to add an existing file. 
 
-2. At the top right of the file list, select the ‘Add file’ button.
+2. At the top right of the file list, select the **Add file** button.
 
-3. A dropdown menu will appear. Select the ‘Upload files’ option.
+3. A dropdown menu will appear. Select the **Upload files** option.
 
 ![screenshot of uploading a file](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/upload-files.png)
 
@@ -14,24 +14,24 @@ There are two ways to add an existing file to a GitHub repository: using a web b
 
    a. Drag and drop your file(s) onto the interface.
 
-   b. Select the ‘choose your files’ link and select your file(s).
+   b. Select the **choose your files** link and select your file(s).
 
-5. Optional: Add a description of the file in the ‘Commit changes’ box below the file uploader. A description helps others understand the purpose of the content you are adding to the repository.
+5. Optional: Add a description of the file in the **Commit changes** box below the file uploader. A description helps others understand the purpose of the content you are adding to the repository.
 
 ![screenshot of upload options](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/upload-options.png)
 
-6. At the bottom of the ‘Commit changes’ box, select a radio button for one of two options:
+6. At the bottom of the **Commit changes** box, select a radio button for one of two options:
 
    a. Commit directly to the current repository branch.
 
-   b. Create a new branch and submit a pull request. If you choose to create a new branch, a text entry box will appear for you to enter your branch name. The text on the green button at the bottom of the page will also change from ‘Commit changes’ to ‘Propose changes.’
+   b. Create a new branch and submit a pull request. If you choose to create a new branch, a text entry box will appear for you to enter your branch name. The text on the green button at the bottom of the page will also change from **Commit changes** to **Propose changes**.
 
 7. Commit your changes:
 
-   a. Commit to the current branch by selecting the green ‘Commit changes’ button. GitHub will add your files to the repository.
+   a. Commit to the current branch by selecting the green **Commit changes** button. GitHub will add your files to the repository.
 
 ![screenshot of committing changes](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/commit-changes.png)
 
-   b. Create a new branch by selecting the green ‘Propose changes’ button. GitHub will initiate your pull request.
+   b. Create a new branch by selecting the green **Propose changes** button. GitHub will initiate your pull request.
 
 ![screenshot of proposing changes](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/propose-changes.png)
