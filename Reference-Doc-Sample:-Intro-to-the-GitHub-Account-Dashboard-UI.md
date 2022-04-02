@@ -78,21 +78,6 @@ Select the ‘Pull requests’ link to view your [pull requests](https://docs.gi
 | Mentioned | Pull requests that mentioned you. |
 | Review requests | Pull requests that requested your review. |
 
-GitHub also allows you to sort search results by the following criteria:
-
-| Criteria | Description |
---- | ---
-| Open or closed status | x |
-| Repository visibility (private or public) | x |
-| Organization or owner | x |
-| Newest | x |
-| Oldest | x |
-| Most commented | x |
-| Least commented | x |
-| Recently updated | x |
-| Least recently updated | x |
-| Most reactions (by reaction type) | x |
-
 ![screenshot of pull requests UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/pull-requests-ui.png)
 
 ### Issues 
@@ -101,24 +86,9 @@ Select the ‘Issues’ link to view your [issues](https://docs.github.com/en/is
 
 | Category | Description |
 --- | ---
-| Created | x |
-| Assigned | x |
-| Mentioned | x |
-
-GitHub also allows you to sort search results by the following criteria:
-
-| Criteria | Description |
---- | ---
-| Open or closed status | x |
-| Repository visibility (private or public) | x |
-| Organization or owner | x |
-| Newest | x |
-| Oldest | x |
-| Most commented | x |
-| Least commented | x |
-| Recently updated | x |
-| Least recently updated | x |
-| Most reactions (by reaction type) | x |
+| Created | Issues you created. |
+| Assigned | Issues assigned to you. |
+| Mentioned | Issues that mentioned you. |
 
 ![screenshot of issues UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/issues-ui.png)
 
@@ -142,21 +112,11 @@ You can select from the following categories on the left sidebar of the notifica
 
 | Category | Description |
 --- | ---
-| Assigned | x |
-| Participating | x |
-| Mentioned | x |
-| Team Mentioned | x |
-| Review Requested | x |
-
-You can select from the following categories in the filter search bar on the notifications page for more filtering options:
-
-| Category | Description |
---- | ---
-| Repository | x |
-| Status or discussion type | x |
-| Notification reason | x |
-| Notification author | x |
-| Organization | x |
+| Assigned | Notifications of new items assigned to you. |
+| Participating | Notifications about things you're participating in. |
+| Mentioned | Notifications of personal mentions. |
+| Team Mentioned | Notifications of team mentions. |
+| Review Requested | Notifications of repository review requests. |
 
 ![screenshot of notifications UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/notifications-ui.png)
 
