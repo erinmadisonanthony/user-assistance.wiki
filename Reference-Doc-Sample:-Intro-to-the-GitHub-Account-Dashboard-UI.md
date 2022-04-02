@@ -42,26 +42,26 @@ You can input text into the search box to search for any resource on GitHub, eit
 
 | Category | Description |
 --- | ---
-| Repositories | GitHub repositories that contain your search keyword. |
+| Repositories | GitHub [repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) that contain your search keyword. |
 | Code | GitHub code snippets that contain your search keyword. |
-| Commits | GitHub commits that contain your search keyword. |
-| Issues | GitHub issues that contain your search keyword. | 
-| Discussions | GitHub discussions that contain your search keyword. |
-| Packages | GitHub packages that contain your search keyword. |
-| Marketplace | GitHub marketplace items that contain your search keyword. |
-| Topics | GitHub topics that contain your search keyword. |
-| Wikis | GitHub wikis that contain your search keyword. |
-| Users | GitHub user profiles that contain your search keyword. |
+| Commits | GitHub [commits](https://github.com/git-guides/git-commit) that contain your search keyword. |
+| Issues | GitHub [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) that contain your search keyword. | 
+| Discussions | GitHub [discussions](https://docs.github.com/en/discussions/collaborating-with-your-community-using-discussions/about-discussions) that contain your search keyword. |
+| Packages | GitHub [packages](https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages) that contain your search keyword. |
+| Marketplace | GitHub [marketplace](https://github.com/marketplace) items that contain your search keyword. |
+| Topics | GitHub [topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) that contain your search keyword. |
+| Wikis | GitHub [wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) that contain your search keyword. |
+| Users | GitHub [user profiles](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile) that contain your search keyword. |
 
 GitHub also allows you to sort search results by the following criteria:
 
 | Criteria | Description |
 --- | ---
 | Best match | Items that best match your search keyword. |
-| Most stars | Items with the most stars. |
-| Fewest stars | Items with the fewest stars. |
-| Most forks | Items with the most forks. |
-| Fewest forks | Items with the fewest forks. |
+| Most stars | Items with the most [stars](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars). |
+| Fewest stars | Items with the fewest [stars](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars). |
+| Most forks | Items with the most [forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks). |
+| Fewest forks | Items with the fewest [forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks). |
 | Recently updated | Most recently updated items. |
 | Least recently updated | Least recently updated items. |
 
@@ -115,8 +115,8 @@ You can select from the following categories on the left sidebar of the notifica
 | Assigned | Notifications of new items assigned to you. |
 | Participating | Notifications about things you're participating in. |
 | Mentioned | Notifications of personal mentions. |
-| Team Mentioned | Notifications of team mentions. |
-| Review Requested | Notifications of repository review requests. |
+| Team Mentioned | Notifications of [team](https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams) mentions. |
+| Review Requested | Notifications of repository [pull request review requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review). |
 
 ![screenshot of notifications UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/notifications-ui.png)
 
