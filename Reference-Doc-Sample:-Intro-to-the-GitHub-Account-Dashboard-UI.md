@@ -166,7 +166,7 @@ Select the ‘+’ icon on the right side of the top navigation bar to view the 
 
 | Menu Option | Description |
 --- | ---
-| New repository | Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories). |
+| New repository | Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories). | 
 
 | Import repository | Select this option to import an existing [repository](https://docs.github.com/en/repositories) to GitHub. |
 
