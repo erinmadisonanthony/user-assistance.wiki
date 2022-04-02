@@ -40,26 +40,30 @@ The top navigation bar contains a manual entry search box, five categorized sear
 
 You can input text into the search box to search for any resource on GitHub, either within or outside your account. GitHub organizes search results into the following categories:
 
-* Repositories
-* Code
-* Commits
-* Issues
-* Discussions
-* Packages
-* Marketplace
-* Topics
-* Wikis
-* Users
+| Category | Description |
+--- | ---
+| Repositories | x |
+| Code | x |
+| Commits | x |
+| Issues | x | 
+| Discussions | x |
+| Packages | x |
+| Marketplace | x |
+| Topics | x |
+| Wikis | x |
+| Users | x |
 
 GitHub also allows you to sort search results by the following criteria:
 
-* Best match
-* Most stars
-* Fewest stars
-* Most forks
-* Fewest forks
-* Recently updated
-* Least recently updated
+| Criteria | Description |
+--- | ---
+| Best match | x |
+| Most stars | x |
+| Fewest stars | x |
+| Most forks | x |
+| Fewest forks | x |
+| Recently updated | x |
+| Least recently updated | x |
 
 ![screenshot of search box UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/search-box-ui.png)
 
@@ -67,23 +71,27 @@ GitHub also allows you to sort search results by the following criteria:
 
 Select the ‘Pull requests’ link to view your [pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). GitHub organizes search results into the following categories:
 
-* Created
-* Assigned
-* Mentioned 
-* Review requests
+| Category | Description |
+--- | ---
+| Created | x |
+| Assigned | x |
+| Mentioned | x |
+| Review requests | x |
 
 GitHub also allows you to sort search results by the following criteria:
 
-* Open or closed status
-* Repository visibility (private or public)
-* Organization or owner
-* Newest
-* Oldest
-* Most commented
-* Least commented
-* Recently updated
-* Least recently updated
-* Most reactions (by reaction type)
+| Criteria | Description |
+--- | ---
+| Open or closed status | x |
+| Repository visibility (private or public) | x |
+| Organization or owner | x |
+| Newest | x |
+| Oldest | x |
+| Most commented | x |
+| Least commented | x |
+| Recently updated | x |
+| Least recently updated | x |
+| Most reactions (by reaction type) | x |
 
 ![screenshot of pull requests UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/pull-requests-ui.png)
 
@@ -91,22 +99,26 @@ GitHub also allows you to sort search results by the following criteria:
 
 Select the ‘Issues’ link to view your [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues). GitHub organizes search results into the following categories:
 
-* Created
-* Assigned
-* Mentioned
+| Category | Description |
+--- | ---
+| Created | x |
+| Assigned | x |
+| Mentioned | x |
 
 GitHub also allows you to sort search results by the following criteria:
 
-* Open or closed status
-* Repository visibility (private or public)
-* Organization or owner
-* Newest
-* Oldest
-* Most commented
-* Least commented
-* Recently updated
-* Least recently updated
-* Most reactions (by reaction type)
+| Criteria | Description |
+--- | ---
+| Open or closed status | x |
+| Repository visibility (private or public) | x |
+| Organization or owner | x |
+| Newest | x |
+| Oldest | x |
+| Most commented | x |
+| Least commented | x |
+| Recently updated | x |
+| Least recently updated | x |
+| Most reactions (by reaction type) | x |
 
 ![screenshot of issues UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/issues-ui.png)
 
@@ -128,19 +140,23 @@ Select the bell-shaped icon on the right side of the top navigation bar to view 
 
 You can select from the following categories on the left sidebar of the notifications page to filter your notifications:
 
-* Assigned
-* Participating
-* Mentioned
-* Team Mentioned
-* Review Requested
+| Category | Description |
+--- | ---
+| Assigned | x |
+| Participating | x |
+| Mentioned | x |
+| Team Mentioned | x |
+| Review Requested | x |
 
 You can select from the following categories in the filter search bar on the notifications page for more filtering options:
 
-* Repository
-* Status or discussion type
-* Notification reason
-* Notification author
-* Organization
+| Category | Description |
+--- | ---
+* Repository | x |
+* Status or discussion type | x |
+* Notification reason | x |
+* Notification author | x |
+* Organization | x |
 
 ![screenshot of notifications UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/notifications-ui.png)
 
@@ -148,15 +164,17 @@ You can select from the following categories in the filter search bar on the not
 
 Select the ‘+’ icon on the right side of the top navigation bar to view the actions dropdown menu options. You'll see the following menu options:
 
-**New repository.** Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories).
+| Menu Option | Description |
+--- | ---
+| New repository | Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories). |
 
-**Import repository.** Select this option to import an existing [repository](https://docs.github.com/en/repositories) to GitHub.
+| Import repository | Select this option to import an existing [repository](https://docs.github.com/en/repositories) to GitHub. |
 
-**New gist.** Select this option to create a new GitHub [gist](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists).
+| New gist | Select this option to create a new GitHub [gist](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists). |
 
-**New organization.** Select this option to create a new GitHub [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations).
+| New organization | Select this option to create a new GitHub [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations). |
 
-**New project.** Select this option to create a new GitHub [project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects).
+| New project | Select this option to create a new GitHub [project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects). |
 
 ![screenshot of actions dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/actions-dropdown-menu.png)
 
@@ -164,31 +182,33 @@ Select the ‘+’ icon on the right side of the top navigation bar to view the 
 
 Select your account profile picture on the right side of the top navigation bar to view the account dropdown menu options. You'll see the following menu options:
 
-**Set status.** Select this option to set an availability [status](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#setting-a-status) for others to view.
+| Menu Option | Description |
+--- | ---
+| Set status | Select this option to set an availability [status](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#setting-a-status) for others to view. |
 
-**Your profile.** Select this option to view your GitHub account [profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile).
+| Your profile | Select this option to view your GitHub account [profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile). |
 
-**Your repositories.** Select this option to view your GitHub [repositories](https://docs.github.com/en/repositories).
+| Your repositories | Select this option to view your GitHub [repositories](https://docs.github.com/en/repositories). |
 
-**Your codespaces.** Select this option to view your GitHub [codespaces](https://github.com/features/codespaces).
+| Your codespaces | Select this option to view your GitHub [codespaces](https://github.com/features/codespaces). |
 
-**Your organizations.** Select this option to view your GitHub [organizations](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations).
+| Your organizations | Select this option to view your GitHub [organizations](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations). |
 
-**Your projects.** Select this option to view your GitHub [projects](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects).
+| Your projects | Select this option to view your GitHub [projects](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects). |
 
-**Your stars.** Select this option to view a list of repositories you’ve [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars).
+| Your stars | Select this option to view a list of repositories you’ve [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars). |
 
-**Your gists.** Select this option to view your GitHub [gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists).
+| Your gists | Select this option to view your GitHub [gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists). |
 
-**Upgrade.** Select this option to [upgrade](https://docs.github.com/en/billing/managing-billing-for-your-github-account/upgrading-your-github-subscription) your GitHub account plan.
+| Upgrade | Select this option to [upgrade](https://docs.github.com/en/billing/managing-billing-for-your-github-account/upgrading-your-github-subscription) your GitHub account plan. |
 
-**Feature preview.** Select this option to view a summary of new GitHub [features](https://github.com/features).
+| Feature preview | Select this option to view a summary of new GitHub [features](https://github.com/features). |
 
-**Help.** Select this option to view GitHub’s product [documentation](https://docs.github.com/en) and help links.
+| Help | Select this option to view GitHub’s product [documentation](https://docs.github.com/en) and help links. |
 
-**Settings.** Select this option to manage your GitHub account [settings](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-user-account-settings).
+| Settings | Select this option to manage your GitHub account [settings](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-user-account-settings). |
 
-**Sign out.** Select this option to [log out](https://github.com/logout) of your GitHub account.
+| Sign out | Select this option to [log out](https://github.com/logout) of your GitHub account. |
 
 ![screenshot of account dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/account-dropdown-menu.png)
 
@@ -200,11 +220,13 @@ The sidebar contains an organization dropdown menu, a list of links to recent re
 
 Select the dropdown menu next to your [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations) name at the top of the sidebar to view the organization dropdown menu options. You'll see the following menu options:
 
-* **Switch dashboard context.** Select this option to switch your dashboard context to another GitHub organization.
+| Menu Option | Description |
+--- | ---
+| Switch dashboard context | Select this option to switch your dashboard context to another GitHub organization. |
 
-* **Manage organizations.** Select this option to manage your GitHub organizations.
+| Manage organizations | Select this option to manage your GitHub organizations. |
 
-* **Create organization.** Select this option to create a new GitHub organization.
+| Create organization | Select this option to create a new GitHub organization. |
 
 ![screenshot of organization dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/organization-dropdown-menu.png)
 
