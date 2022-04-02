@@ -167,13 +167,9 @@ Select the ‘+’ icon on the right side of the top navigation bar to view the 
 | Menu Option | Description |
 --- | ---
 | New repository | Select this option to create a new GitHub [repository](https://docs.github.com/en/repositories). | 
-
 | Import repository | Select this option to import an existing [repository](https://docs.github.com/en/repositories) to GitHub. |
-
 | New gist | Select this option to create a new GitHub [gist](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists). |
-
 | New organization | Select this option to create a new GitHub [organization](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations). |
-
 | New project | Select this option to create a new GitHub [project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects). |
 
 ![screenshot of actions dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/actions-dropdown-menu.png)
@@ -185,29 +181,17 @@ Select your account profile picture on the right side of the top navigation bar 
 | Menu Option | Description |
 --- | ---
 | Set status | Select this option to set an availability [status](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#setting-a-status) for others to view. |
-
 | Your profile | Select this option to view your GitHub account [profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile). |
-
 | Your repositories | Select this option to view your GitHub [repositories](https://docs.github.com/en/repositories). |
-
 | Your codespaces | Select this option to view your GitHub [codespaces](https://github.com/features/codespaces). |
-
 | Your organizations | Select this option to view your GitHub [organizations](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/about-organizations). |
-
 | Your projects | Select this option to view your GitHub [projects](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects). |
-
 | Your stars | Select this option to view a list of repositories you’ve [starred](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars). |
-
 | Your gists | Select this option to view your GitHub [gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists). |
-
 | Upgrade | Select this option to [upgrade](https://docs.github.com/en/billing/managing-billing-for-your-github-account/upgrading-your-github-subscription) your GitHub account plan. |
-
 | Feature preview | Select this option to view a summary of new GitHub [features](https://github.com/features). |
-
 | Help | Select this option to view GitHub’s product [documentation](https://docs.github.com/en) and help links. |
-
 | Settings | Select this option to manage your GitHub account [settings](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-user-account-settings). |
-
 | Sign out | Select this option to [log out](https://github.com/logout) of your GitHub account. |
 
 ![screenshot of account dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/account-dropdown-menu.png)
@@ -223,9 +207,7 @@ Select the dropdown menu next to your [organization](https://docs.github.com/en/
 | Menu Option | Description |
 --- | ---
 | Switch dashboard context | Select this option to switch your dashboard context to another GitHub organization. |
-
 | Manage organizations | Select this option to manage your GitHub organizations. |
-
 | Create organization | Select this option to create a new GitHub organization. |
 
 ![screenshot of organization dropdown menu](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/organization-dropdown-menu.png)
