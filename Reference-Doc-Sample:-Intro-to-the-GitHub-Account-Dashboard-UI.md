@@ -42,28 +42,28 @@ You can input text into the search box to search for any resource on GitHub, eit
 
 | Category | Description |
 --- | ---
-| Repositories | x |
-| Code | x |
-| Commits | x |
-| Issues | x | 
-| Discussions | x |
-| Packages | x |
-| Marketplace | x |
-| Topics | x |
-| Wikis | x |
-| Users | x |
+| Repositories | GitHub repositories that contain your search keyword. |
+| Code | GitHub code snippets that contain your search keyword. |
+| Commits | GitHub commits that contain your search keyword. |
+| Issues | GitHub issues that contain your search keyword. | 
+| Discussions | GitHub discussions that contain your search keyword. |
+| Packages | GitHub packages that contain your search keyword. |
+| Marketplace | GitHub marketplace items that contain your search keyword. |
+| Topics | GitHub topics that contain your search keyword. |
+| Wikis | GitHub wikis that contain your search keyword. |
+| Users | GitHub user profiles that contain your search keyword. |
 
 GitHub also allows you to sort search results by the following criteria:
 
 | Criteria | Description |
 --- | ---
-| Best match | x |
-| Most stars | x |
-| Fewest stars | x |
-| Most forks | x |
-| Fewest forks | x |
-| Recently updated | x |
-| Least recently updated | x |
+| Best match | Items that best match your search keyword. |
+| Most stars | Items with the most stars. |
+| Fewest stars | Items with the fewest stars. |
+| Most forks | Items with the most forks. |
+| Fewest forks | Items with the fewest forks. |
+| Recently updated | Most recently updated items. |
+| Least recently updated | Least recently updated items. |
 
 ![screenshot of search box UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/search-box-ui.png)
 
@@ -73,10 +73,10 @@ Select the ‘Pull requests’ link to view your [pull requests](https://docs.gi
 
 | Category | Description |
 --- | ---
-| Created | x |
-| Assigned | x |
-| Mentioned | x |
-| Review requests | x |
+| Created | Pull requests you created. |
+| Assigned | Pull requests assigned to you. |
+| Mentioned | Pull requests that mentioned you. |
+| Review requests | Pull requests that requested your review. |
 
 GitHub also allows you to sort search results by the following criteria:
 
