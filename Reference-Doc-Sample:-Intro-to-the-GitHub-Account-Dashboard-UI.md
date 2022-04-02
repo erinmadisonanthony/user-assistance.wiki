@@ -69,7 +69,7 @@ GitHub also allows you to sort search results by the following criteria:
 
 ### Pull Requests
 
-Select the ‘Pull requests’ link to view your [pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). GitHub organizes search results into the following categories:
+Select the **Pull requests** link to view your [pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). GitHub organizes search results into the following categories:
 
 | Category | Description |
 --- | ---
@@ -82,7 +82,7 @@ Select the ‘Pull requests’ link to view your [pull requests](https://docs.gi
 
 ### Issues 
 
-Select the ‘Issues’ link to view your [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues). GitHub organizes search results into the following categories:
+Select the **Issues** link to view your [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues). GitHub organizes search results into the following categories:
 
 | Category | Description |
 --- | ---
@@ -94,13 +94,13 @@ Select the ‘Issues’ link to view your [issues](https://docs.github.com/en/is
 
 ### Marketplace
 
-Select the ‘Marketplace’ link to view the GitHub [marketplace](https://github.com/marketplace). The marketplace allows you to search for tools to extend GitHub’s functionality.
+Select the **Marketplace** link to view the GitHub [marketplace](https://github.com/marketplace). The marketplace allows you to search for tools to extend GitHub’s functionality.
 
 ![screenshot of marketplace UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/marketplace-ui.png)
 
 ### Explore
 
-Select the ‘Explore’ link to see the latest trending items of interest in the GitHub community. You can “[star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)” topics and repositories of interest to train GitHub’s algorithm to show you the most relevant content. 
+Select the **Explore** link to see the latest trending items of interest in the GitHub community. You can “[star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)” topics and repositories of interest to train GitHub’s algorithm to show you the most relevant content. 
 
 ![screenshot of explore UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/explore-ui.png)
 
@@ -122,7 +122,7 @@ You can select from the following categories on the left sidebar of the notifica
 
 ### Actions Dropdown Menu
 
-Select the ‘+’ icon on the right side of the top navigation bar to view the actions dropdown menu options. You'll see the following menu options:
+Select the **+** icon on the right side of the top navigation bar to view the actions dropdown menu options. You'll see the following menu options:
 
 | Menu Option | Description |
 --- | ---
@@ -174,7 +174,7 @@ Select the dropdown menu next to your [organization](https://docs.github.com/en/
 
 ### Recent Repositories
 
-Select the green ‘New’ button to create a new GitHub [repository](https://docs.github.com/en/repositories). You can input text into the ‘Find a repository…’ search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
+Select the green **New** button to create a new GitHub [repository](https://docs.github.com/en/repositories). You can input text into the **Find a repository…** search bar to search for an existing repository. Below the search bar is a list of shortcut links to the repositories you’ve contributed to most recently in reverse chronological order. 
 
 ![screenshot of recent repositories UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/recent-repositories-ui.png)
 
