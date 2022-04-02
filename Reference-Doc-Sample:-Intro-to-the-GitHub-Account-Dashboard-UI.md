@@ -152,11 +152,11 @@ You can select from the following categories in the filter search bar on the not
 
 | Category | Description |
 --- | ---
-* Repository | x |
-* Status or discussion type | x |
-* Notification reason | x |
-* Notification author | x |
-* Organization | x |
+| Repository | x |
+| Status or discussion type | x |
+| Notification reason | x |
+| Notification author | x |
+| Organization | x |
 
 ![screenshot of notifications UI](https://github.com/erinmadisonanthony/user-assistance/blob/main/images/notifications-ui.png)
 
